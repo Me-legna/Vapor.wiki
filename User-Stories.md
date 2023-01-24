@@ -106,3 +106,61 @@
   * When I'm on the `/cart` pages:
     * I can click "Remove" to remove a Game I have added to my cart.
       * So that I can remove a game I no longer wish to purchase.
+
+
+
+## Orders
+
+### Creating Orders
+
+* As a logged in user, I want to be able to add my purchase order to my order history.
+  * When I'm on the `/cart` page:
+    * I can add the submit my purchase order and save it.
+      * So that it's added to my previous orders.
+
+### Viewing Orders
+
+* As a logged in user, I want to be able to view my order history.
+  * When I'm on the `/orders` page:
+    * I can view the orders I've made.
+      * So that I can keep track of the games I've purchased.
+
+### Updating Order
+
+* As a logged in user, I want to be able to update a previous order.
+  * When I'm on the `/orders/:orderId` page:
+    * I can click "Request Refund" to return a game I didn't like and update my order.
+      * So that I can get a refund for a game that was straight cheeks.
+
+
+
+## Reviews
+
+### Creating Reviews
+
+* As a logged in user, I want to be able to write a review for a game I've played.
+  * When I'm on the `/cart` page:
+    * I can add the write a review for a game I've played.
+      * So I can support the developers and look out for my fellow player.
+
+### Viewing Reviews
+
+* As a logged in user, I want to be able to view my reviews.
+  * When I'm on the `/game/:gameId`, `/myReviews` page:
+    * I can view the reviews I've made.
+      * So that I can keep track of the games I've reviewed.
+
+### Updating Review
+
+* As a logged in user, I want to be able to update a review.
+  * When I'm on the `/game/:gameId`, `/myReviews` page:
+    * I can click "Edit Review" to update a review I've made.
+      * So that I can fix any errors I make in my Review.
+
+### Deleting Review
+
+* As a logged in user, I want to be able to delete a review I've made.
+  * When I'm on the `/game/:gameId`, `/myReviews` pages:
+    * I can click "Delete" to permanently delete a review I have written.
+      * So that when I realize I shouldn't have publicly said something, I can easily remove it.
+
