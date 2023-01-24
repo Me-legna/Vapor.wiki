@@ -21,15 +21,15 @@ Vapor, a game marketplace and community, is a website for users to purchase, pla
 
 #Future Features
 
-### 5. Reviews
+### 5. Orders
+* Logged in users can add an order to their purchase history
+* Logged in users can edit their own orders
+* Only the current user can see their own purchases
+
+### 6. Reviews
 * Logged in users can post a review on a game listing
 * Logged in users can edit and delete their own reviews
 * Any user can see a game listings review
-
-### 6. Community Posts
-* Logged in users can create a post to the community to share their experience with a game
-* Logged in users can edit and delete their own posts
-* Any logged in user can see other users' posts
 
 ### 7. Live Chat with Friends/Groups of Friends
 * Logged in users can create a private live chat with a friend or group of friends
